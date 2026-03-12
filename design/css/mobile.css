@@ -1,4 +1,44 @@
 @media (max-width: 768px) {
-    
+
+    body {
+        padding: 0px 25px 50px;
+    }
+
+    .header {
+        display: none;
+    }
+
+    .header_container {
+        margin-top: 0;
+    }
+
+    .menu_logo_container {
+        display: flex;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .icon_menu {
+        display: flex;
+        width: 16px;
+        height: 15px;
+    }
+
+    .icon_image_container {
+        gap: 20px;
+    }
+
+    .image_avatar {
+        width: 30px;
+        height: 30px;
+    }
+
+    .line_break {
+        display: none;
+    }
+
+    .attribution {
+        display: none;
+    }
 
 }
