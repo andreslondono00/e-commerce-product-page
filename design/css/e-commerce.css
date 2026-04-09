@@ -21,6 +21,8 @@ body {
 .header {
     display: flex;
     gap: 30px;
+    height: 100%;
+    align-items: center;
 }
 
 .header a {
@@ -28,11 +30,21 @@ body {
     font-weight: 400;
     color: hsl(236, 13%, 42%);
     text-decoration: none;
+    display: flex;
+    height: 100%;
+    align-items: center;
+}
+
+.header a:hover {
+    cursor: pointer;
+    border-bottom: 4px solid hsl(26, 100%, 55%);
 }
 
 .logo_header_container {
     display: flex;
     gap: 80px;
+    height: 100%;
+    align-items: center;
 }
 
 .icon_menu {
@@ -54,6 +66,11 @@ body {
     width: 45px;
     height: 45px;
     border-radius: 50%;
+}
+
+.image_avatar:hover {
+    cursor: pointer;
+    border: 2px solid hsl(26, 100%, 55%);
 }
 
 .line_break {
@@ -85,7 +102,6 @@ body {
 }
 
 .thumbnail_images {
-    width: 20.5%;
     display: flex;
     gap: 30px;
 }
@@ -94,8 +110,23 @@ body {
     border-radius: 10px;
 }
 
+.thumbnail_images img:hover {
+    cursor: pointer;
+    opacity: 0.5;
+}
+
+.thumbnail_images div.activated {
+    border-radius: 13px;
+    border: 3px solid hsl(26, 100%, 55%);
+}
+
+.thumbnail_images div.activated img {
+    opacity: 0.3;
+}
+
 .container_two {
     width: 50%;
+    padding: 100px 0 0 100px;
 }
 
 .subtitle {
@@ -104,10 +135,12 @@ body {
     letter-spacing: 2px;
     font-weight: 700;
     color: hsl(219, 9%, 45%);
+    margin-bottom: 20px;
 }
 
 .title {
-    font-size: 36px;
+    font-size: 44px;
+    line-height: 44px;
 }
 
 .description {
@@ -159,6 +192,10 @@ body {
     justify-content: center;
 }
 
+.icon_button:hover {
+    cursor: pointer;
+}
+
 .icon_minus {
     border-top-left-radius: 5px;
     border-bottom-left-radius: 5px;
@@ -189,6 +226,12 @@ body {
     font-weight: 700;
     background-color: hsl(26, 100%, 55%);
 }
+
+.add_to_cart_container .icon_cart:hover {
+    cursor: pointer;
+    opacity: 0.7;
+}
+
 
 .attribution {
     position: absolute;
